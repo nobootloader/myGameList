@@ -1,4 +1,4 @@
-FROM node:24.0.2-alpine AS builder
+FROM node:26-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
 RUN npm install

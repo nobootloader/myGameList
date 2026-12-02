@@ -1,4 +1,4 @@
-FROM golang:1.24.2
+FROM golang:1.27.4
 WORKDIR /app
 COPY go.mod go.sum ./
 RUN --mount=type=cache,target=/go/pkg/mod \
