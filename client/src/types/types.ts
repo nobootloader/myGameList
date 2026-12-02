@@ -18,6 +18,7 @@ interface Platform {
         id: number;
         abbreviation: string;
         platform_logo: PlatformLogo;
+        name: string;
 }
 export interface SearchedGame {
         id: number;
@@ -52,7 +53,8 @@ export interface Game {
   release_dates: ReleaseDate[];
   similar_games: number[];
   cover: Cover;
-  summary: string
+  summary: string;
+  guid: string;
 }
 
 export interface GameListEntries {
